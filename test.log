@@ -1,0 +1,24 @@
+﻿node.exe : PASS src/Static.test.ts
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS src/Static.test.ts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Статические поля и методы
+    Задача 1. Поле counter
+      √ Поле counter инициализируется с значением 0 (2 ms)
+      √ Проверка работы счетчика counter (1 ms)
+    Задача 2. Поле counterStatic
+      √ Поле counterStatic инициализируется с значением 0
+      √ Проверка работы счетчика counterStatic
+    Задача 3. Метод PI
+      √ Метод возвращает значение PI (1 ms)
+    Задача 4. Метод ceil
+      √ Метод корректно округляет
+
+Test Suites: 1 passed, 1 total
+Tests:       6 passed, 6 total
+Snapshots:   0 total
+Time:        3.832 s
+Ran all test suites.
